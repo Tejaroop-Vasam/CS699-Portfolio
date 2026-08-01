@@ -4,16 +4,22 @@
     font-family: 'Material Symbols Outlined';
     font-weight: normal;
     font-style: normal;
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     line-height: 1;
     letter-spacing: normal;
     text-transform: none;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    vertical-align: middle;
+    vertical-align: -0.2em;
+    margin-right: 0.3rem;
     white-space: nowrap;
     word-wrap: normal;
     direction: ltr;
     -webkit-font-smoothing: antialiased;
+}
+
+h3 .material-symbols-outlined {
+    font-size: 1.4rem;
+    color: var(--link-color);
 }
