@@ -1,18 +1,19 @@
 [data-theme="light"] {
-    --text-primary: #1e293b;
+    --text-primary: #0f172a;
     --heading-color: #1e3a8a;
     --subheading-color: #475569;
     --link-color: #2563eb;
     --link-hover-color: #1d4ed8;
-    --border-color: #e2e8f0;
-    --card-bg: #ffffff;
-    --card-border: #e2e8f0;
-    --card-shadow: rgba(0, 0, 0, 0.03);
-    --blockquote-border: #3b82f6;
-    --blockquote-bg: #f8fafc;
-    --blockquote-text: #64748b;
+    --border-color: rgba(226, 232, 240, 0.8);
+    --card-bg: rgba(255, 255, 255, 0.88);
+    --card-border: rgba(255, 255, 255, 0.7);
+    --card-shadow: rgba(0, 0, 0, 0.08);
+    --blockquote-border: #2563eb;
+    --blockquote-bg: rgba(241, 245, 249, 0.85);
+    --blockquote-text: #334155;
     --badge-bg: #eff6ff;
     --badge-text: #1d4ed8;
     --badge-border: #bfdbfe;
     --footer-text: #64748b;
+    --bg-image-filter: blur(3px) brightness(0.95);
 }

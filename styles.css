@@ -32,6 +32,9 @@ html {
     font-weight: 500;
     cursor: pointer;
     transition: all 0.2s ease;
+    position: fixed;
+    top: 20px;
+    right: 20px;
 }
 
 .theme-btn:hover {
@@ -44,8 +47,9 @@ body::before {
     position: fixed;
     inset: -10px;
     background: url('iitb.jpg') no-repeat center center / cover;
-    filter: blur(3px);
+    filter: var(--bg-image-filter, blur(3px));
     z-index: -1;
+    transition: filter 0.3s ease;
 }
 
 h1,
@@ -92,9 +96,11 @@ hr {
 .card {
     padding: 2rem;
     background: var(--card-bg);
-    border-radius: 12px;
+    border-radius: 16px;
     border: 1px solid var(--card-border);
-    box-shadow: 0 4px 12px var(--card-shadow);
+    box-shadow: 0 8px 32px var(--card-shadow);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
 }
 
 blockquote {
@@ -125,6 +131,22 @@ li {
     border-radius: 20px;
     font-size: 0.9rem;
     font-weight: 500;
+    transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+li:hover {
+    transform: translateY(-2px);
+}
+
+li a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+li a:hover {
+    color: var(--link-hover-color);
+    text-decoration: underline;
 }
 
 footer {

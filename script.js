@@ -2,7 +2,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const themeToggleBtn = document.getElementById('theme-toggle');
     const htmlElement = document.documentElement;
 
-    // Load saved theme from localStorage or default to current data-theme attribute
     const savedTheme = localStorage.getItem('theme') || htmlElement.getAttribute('data-theme') || 'light';
     htmlElement.setAttribute('data-theme', savedTheme);
     updateButtonIcon(savedTheme);
