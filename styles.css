@@ -113,13 +113,12 @@ hr {
 }
 
 .card {
-    padding: 2rem;
+    padding: 1.25rem;
     background: var(--card-bg);
     border-radius: 16px;
     border: 1px solid var(--card-border);
     box-shadow: 0 8px 32px var(--card-shadow);
     backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
 }
 
 blockquote {
@@ -195,4 +194,38 @@ footer {
 
 .t-c {
     text-align: center;
+}
+
+.education-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    overflow: hidden;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.education-table th,
+.education-table td {
+    padding: 0.75rem 1rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.education-table th {
+    background-color: var(--badge-bg);
+    color: var(--heading-color);
+    font-weight: 600;
+}
+
+.education-table td {
+    color: var(--text-primary);
+}
+
+.education-table tr:last-child td {
+    border-bottom: none;
+}
+
+.o-s {
+    overflow: scroll;
 }

@@ -14,3 +14,7 @@
     flex: 1;
     min-height: 0;
 }
+
+.jc-b {
+    justify-content: space-between;
+}
