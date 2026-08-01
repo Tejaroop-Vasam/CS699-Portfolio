@@ -1,0 +1,18 @@
+[data-theme="light"] {
+    --text-primary: #1e293b;
+    --heading-color: #1e3a8a;
+    --subheading-color: #475569;
+    --link-color: #2563eb;
+    --link-hover-color: #1d4ed8;
+    --border-color: #e2e8f0;
+    --card-bg: #ffffff;
+    --card-border: #e2e8f0;
+    --card-shadow: rgba(0, 0, 0, 0.03);
+    --blockquote-border: #3b82f6;
+    --blockquote-bg: #f8fafc;
+    --blockquote-text: #64748b;
+    --badge-bg: #eff6ff;
+    --badge-text: #1d4ed8;
+    --badge-border: #bfdbfe;
+    --footer-text: #64748b;
+}
