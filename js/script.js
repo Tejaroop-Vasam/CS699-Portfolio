@@ -2,7 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const themeToggleBtn = document.getElementById('theme-toggle');
     const htmlElement = document.documentElement;
 
-    const savedTheme = localStorage.getItem('theme') || htmlElement.getAttribute('data-theme') || 'light';
+    const savedTheme = localStorage.getItem('theme') || htmlElement.getAttribute('data-theme') || 'dark';
     htmlElement.setAttribute('data-theme', savedTheme);
     updateButtonIcon(savedTheme);
 

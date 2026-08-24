@@ -1,0 +1,40 @@
+.df {
+    display: flex;
+}
+
+.fd-c {
+    flex-direction: column;
+}
+
+.fd-r {
+    flex-direction: row;
+}
+
+.ai-c {
+    align-items: center;
+}
+
+.ai-fs {
+    align-items: flex-start;
+}
+
+.jc-c {
+    justify-content: center;
+}
+
+.jc-b {
+    justify-content: space-between;
+}
+
+.fw-w {
+    flex-wrap: wrap;
+}
+
+.flex-1 {
+    flex: 1;
+    min-height: 0;
+}
+
+.flex-shrink-0 {
+    flex-shrink: 0;
+}

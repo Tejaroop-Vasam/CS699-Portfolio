@@ -1,112 +1,156 @@
 <!DOCTYPE html>
-<html lang="en" class="pd-2" data-theme="light">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tejaroop Vasam</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+    <title>Tejaroop Vasam | Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
 </head>
 
-
-<body class="h-100 df fd-c ai-c gap-1">
-    <div class="content card h-100 df fd-c jc-b w-80 gap-2">
-        <header class="df ai-c jc-c gap-2 header-container">
-            <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
-                <span class="material-symbols-outlined">dark_mode</span> Dark Mode
-            </button>
-            <img src="Profile-pic.jpeg" alt="Tejaroop Vasam" class="header-profile-pic">
-            <div class="header-details df fd-c">
-                <h1>Tejaroop Vasam</h1>
-                <h2><span class="material-symbols-outlined">school</span> MTech CS TA at IIT Bombay</h2>
-                <nav>
-                    <a href="#about"><span class="material-symbols-outlined">person</span> About Me</a> |
-                    <a href="#education"><span class="material-symbols-outlined">school</span> Education</a> |
-                    <a href="#technologies"><span class="material-symbols-outlined">code</span> Technologies</a> |
-                    <a href="#connect"><span class="material-symbols-outlined">link</span> Connect</a>
-                </nav>
+<body>
+    <div class="layout-container df h-vh max-w-1300 m-auto pd-15 gap-15">
+        <aside class="sidebar card w-260 flex-shrink-0 df fd-c gap-2 sticky o-a pd-2-15">
+            <div class="sidebar-profile df fd-c ai-fs gap-1">
+                <img src="images/Profile-pic.jpeg" alt="Tejaroop Vasam" class="header-profile-pic">
+                <div>
+                    <h1 class="profile-name fs-14 fw-700">Tejaroop Vasam</h1>
+                    <p class="profile-tagline fs-088">MTech CS TA at IIT Bombay</p>
+                </div>
             </div>
-        </header>
 
-
-        <main class="df fd-c ai-c w-100 gap-2 o-s">
-            <section id="about" class="w-100 t-c">
-                <h3><span class="material-symbols-outlined">info</span> About Me</h3>
-                <p>Hello! I am a <em>Computer Science</em> student at <strong>IIT Bombay</strong>, passionate about
-                    AI,
-                    Systems, and software development.</p>
-                <blockquote>
-                    "Strive for continuous learning and deep understanding in computer science."
-                </blockquote>
-            </section>
-
-            <section id="education" class="w-100 t-c">
-                <h3><span class="material-symbols-outlined">school</span> Education</h3>
-                <table class="education-table">
-                    <thead>
-                        <tr>
-                            <th>Level</th>
-                            <th>Institution</th>
-                            <th>Field / Specialization</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Schooling</td>
-                            <td>Jawahar Navodaya Vidyalaya</td>
-                            <td>—</td>
-                        </tr>
-                        <tr>
-                            <td>B.Tech</td>
-                            <td>Osmania University</td>
-                            <td>ECE</td>
-                        </tr>
-                        <tr>
-                            <td>M.Tech</td>
-                            <td>IIT Bombay</td>
-                            <td>CSE</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </section>
-
-            <section id="technologies" class="w-100 t-c">
-                <h3><span class="material-symbols-outlined">terminal</span> Technologies</h3>
-                <p>Frameworks, languages, and tools I work with:</p>
-                <ul>
-                    <li><span class="material-symbols-outlined">html</span> HTML</li>
-                    <li><span class="material-symbols-outlined">css</span> CSS</li>
-                    <li><span class="material-symbols-outlined">javascript</span> JS</li>
-                    <li><span class="material-symbols-outlined">code_blocks</span> Angular</li>
-                    <li><span class="material-symbols-outlined">terminal</span> C#</li>
-                    <li><span class="material-symbols-outlined">memory</span> .NET</li>
-                    <li><span class="material-symbols-outlined">database</span> SQL</li>
-                    <li><span class="material-symbols-outlined">cloud</span> Azure</li>
-                    <li><span class="material-symbols-outlined">cloud_queue</span> AWS</li>
+            <nav>
+                <ul class="sidebar-nav df fd-c gap-085 p-0">
+                    <li><a href="#about" class="nav-link fs-11 fw-600">About</a></li>
+                    <li><a href="#education" class="nav-link fs-11 fw-600">Education</a></li>
+                    <li><a href="#experience" class="nav-link fs-11 fw-600">Experience</a></li>
+                    <li><a href="#projects" class="nav-link fs-11 fw-600">Projects</a></li>
+                    <li><a href="#contact" class="nav-link fs-11 fw-600">Contact</a></li>
                 </ul>
+            </nav>
+
+            <div>
+                <button id="theme-toggle" class="theme-btn df ai-c gap-03 pd-04-09 fs-085 fw-500"
+                    aria-label="Toggle theme">
+                    <span class="material-symbols-outlined">light_mode</span> Light Mode
+                </button>
+            </div>
+        </aside>
+
+        <main class="main-content flex-1 df fd-c gap-15 o-a">
+            <section id="about" class="section-block card df fd-c gap-075 pd-175-2">
+                <h2 class="section-heading df ai-c gap-05 fs-16 fw-700"><span
+                        class="material-symbols-outlined">person</span> About</h2>
+                <div class="section-content">
+                    <p>
+                        Hello! I am a <em>Computer Science</em> student at <strong>IIT Bombay</strong>, passionate about
+                        AI, Systems, and software development.
+                    </p>
+                    <blockquote>
+                        "Strive for continuous learning and deep understanding in computer science."
+                    </blockquote>
+                </div>
             </section>
-            <section id="connect" class="w-100 t-c">
-                <h3><span class="material-symbols-outlined">share</span> Connect with me</h3>
-                <ul>
-                    <li><a href="https://github.com/Tejaroop-Vasam"><span class="material-symbols-outlined">code</span>
-                            GitHub</a></li>
-                    <li><a href="https://www.linkedin.com/in/vasamtejaroop/"><span
-                                class="material-symbols-outlined">work</span> LinkedIn</a></li>
-                    <li><a href="mailto:tejaroop.vasam@gmail.com"><span class="material-symbols-outlined">mail</span>
-                            Email</a></li>
-                    <li><a href="https://www.instagram.com/teja.vasam/"><span
-                                class="material-symbols-outlined">photo_camera</span> Instagram</a></li>
-                    <li><a href="https://twitter.com/TejaroopV"><span class="material-symbols-outlined">tag</span> X</a>
-                    </li>
-                </ul>
+
+            <section id="education" class="section-block card df fd-c gap-075 pd-175-2">
+                <h2 class="section-heading df ai-c gap-05 fs-16 fw-700"><span
+                        class="material-symbols-outlined">school</span> Education</h2>
+                <div class="section-content">
+                    <table class="education-table">
+                        <thead>
+                            <tr>
+                                <th>Level</th>
+                                <th>Institution</th>
+                                <th>Field / Specialization</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Schooling</td>
+                                <td>Jawahar Navodaya Vidyalaya</td>
+                                <td>—</td>
+                            </tr>
+                            <tr>
+                                <td>B.Tech</td>
+                                <td>Osmania University</td>
+                                <td>ECE</td>
+                            </tr>
+                            <tr>
+                                <td>M.Tech</td>
+                                <td>IIT Bombay</td>
+                                <td>CSE</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
+
+            <section id="experience" class="section-block card df fd-c gap-075 pd-175-2">
+                <h2 class="section-heading df ai-c gap-05 fs-16 fw-700"><span
+                        class="material-symbols-outlined">work</span> Experience</h2>
+                <div class="section-content">
+                    <p>
+                        <strong>Teaching Assistant — IIT Bombay</strong>
+                    </p>
+                    <p>
+                        Assisting course instructors with lab sessions, grading, and mentoring undergraduate and
+                        postgraduate students in core Computer Science courses and software lab assignments.
+                    </p>
+                </div>
+            </section>
+
+            <section id="projects" class="section-block card df fd-c gap-075 pd-175-2">
+                <h2 class="section-heading df ai-c gap-05 fs-16 fw-700"><span
+                        class="material-symbols-outlined">terminal</span> Technologies & Projects</h2>
+                <div class="section-content">
+                    <p>Frameworks, languages, and tools I work with:</p>
+                    <ul class="badge-list df fw-w gap-06 p-0">
+                        <li class="pd-04-09 fs-09 fw-500"><span class="material-symbols-outlined">html</span> HTML</li>
+                        <li class="pd-04-09 fs-09 fw-500"><span class="material-symbols-outlined">css</span> CSS</li>
+                        <li class="pd-04-09 fs-09 fw-500"><span class="material-symbols-outlined">javascript</span> JS
+                        </li>
+                        <li class="pd-04-09 fs-09 fw-500"><span class="material-symbols-outlined">code_blocks</span>
+                            Angular</li>
+                        <li class="pd-04-09 fs-09 fw-500"><span class="material-symbols-outlined">terminal</span> C#
+                        </li>
+                        <li class="pd-04-09 fs-09 fw-500"><span class="material-symbols-outlined">memory</span> .NET
+                        </li>
+                        <li class="pd-04-09 fs-09 fw-500"><span class="material-symbols-outlined">database</span> SQL
+                        </li>
+                        <li class="pd-04-09 fs-09 fw-500"><span class="material-symbols-outlined">cloud</span> Azure
+                        </li>
+                        <li class="pd-04-09 fs-09 fw-500"><span class="material-symbols-outlined">cloud_queue</span> AWS
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="contact" class="section-block card df fd-c gap-075 pd-175-2">
+                <h2 class="section-heading df ai-c gap-05 fs-16 fw-700"><span
+                        class="material-symbols-outlined">share</span> Connect with me</h2>
+                <div class="section-content">
+                    <ul class="badge-list df fw-w gap-06 p-0">
+                        <li class="pd-04-09 fs-09 fw-500"><a href="https://github.com/Tejaroop-Vasam" target="_blank"
+                                rel="noopener"><span class="material-symbols-outlined">code</span> GitHub</a></li>
+                        <li class="pd-04-09 fs-09 fw-500"><a href="https://www.linkedin.com/in/vasamtejaroop/"
+                                target="_blank" rel="noopener"><span class="material-symbols-outlined">work</span>
+                                LinkedIn</a></li>
+                        <li class="pd-04-09 fs-09 fw-500"><a href="mailto:tejaroop.vasam@gmail.com"><span
+                                    class="material-symbols-outlined">mail</span> Email</a></li>
+                        <li class="pd-04-09 fs-09 fw-500"><a href="https://www.instagram.com/teja.vasam/"
+                                target="_blank" rel="noopener"><span
+                                    class="material-symbols-outlined">photo_camera</span> Instagram</a></li>
+                        <li class="pd-04-09 fs-09 fw-500"><a href="https://twitter.com/TejaroopV" target="_blank"
+                                rel="noopener"><span class="material-symbols-outlined">tag</span> X</a></li>
+                    </ul>
+                </div>
+            </section>
+
+            <footer class="pd-1 t-c fs-09">
+                <p>&copy; 2026 <span><span class="material-symbols-outlined">badge</span> Tejaroop Vasam</span></p>
+            </footer>
         </main>
-
-
-        <footer class="t-c">
-            <p>&copy; 2026 <span><span class="material-symbols-outlined">badge</span> Tejaroop Vasam</span></p>
-        </footer>
     </div>
 </body>
 

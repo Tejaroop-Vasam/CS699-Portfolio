@@ -5,6 +5,9 @@
     --link-color: #2563eb;
     --link-hover-color: #1d4ed8;
     --border-color: rgba(226, 232, 240, 0.8);
+    --divider-color: rgba(226, 232, 240, 0.8);
+    --sidebar-bg: rgba(255, 255, 255, 0.92);
+    --bg-main: transparent;
     --card-bg: rgba(255, 255, 255, 0.88);
     --card-border: rgba(255, 255, 255, 0.7);
     --card-shadow: rgba(0, 0, 0, 0.08);
@@ -16,4 +19,6 @@
     --badge-border: #bfdbfe;
     --footer-text: #64748b;
     --bg-image-filter: blur(3px) brightness(0.95);
+    --nav-text: #475569;
+    --nav-hover: #2563eb;
 }
